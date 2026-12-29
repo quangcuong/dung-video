@@ -1,0 +1,96 @@
+{
+  "channelName": "Đọc truyện bé nghe",
+  "episodeTitle": "Bé học tiếng Anh tập 2 — Tên và tuổi",
+  "durationInSeconds": 510,
+  "narrationStart": 0.5,
+  "hasNarration": false,
+  "hasMusic": false,
+  "narrationFile": "narration.mp3",
+  "musicFile": "music.wav",
+  "musicVolume": 0.12,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "Mở đầu",
+      "startSec": 0,
+      "endSec": 40,
+      "boardTitle": "Hello, friends!",
+      "boardSubtitle": "Bé học tiếng Anh — Tập 2",
+      "subtitle": "Hello! = Xin chào! Cùng Muse bước vào lớp học nhé!",
+      "vocabBadge": "Hello! = Xin chào!"
+    },
+    {
+      "id": "review1",
+      "title": "Ôn tập 1",
+      "startSec": 40,
+      "endSec": 100,
+      "boardTitle": "Ôn tập tập 1",
+      "boardSubtitle": "bye-bye • please • thank you • sorry",
+      "subtitle": "Cùng ôn lại: Hello, Bye-bye, Please, Thank you, Sorry!"
+    },
+    {
+      "id": "name",
+      "title": "Từ name",
+      "startSec": 100,
+      "endSec": 170,
+      "boardTitle": "name = tên",
+      "boardSubtitle": "My name is Muse.",
+      "subtitle": "My name is Muse. = Tên con là Muse.",
+      "vocabBadge": "name = tên",
+      "pauseStartSec": 152,
+      "pauseDurationSec": 3,
+      "pausePrompt": "Bé hãy nói to tên của mình nhé!"
+    },
+    {
+      "id": "five",
+      "title": "Từ five",
+      "startSec": 170,
+      "endSec": 250,
+      "boardTitle": "five = năm (5)",
+      "boardSubtitle": "I am five years old.",
+      "subtitle": "Five! I am five years old. = Con năm tuổi.",
+      "vocabBadge": "five = 5"
+    },
+    {
+      "id": "boy_girl",
+      "title": "Từ boy / girl",
+      "startSec": 250,
+      "endSec": 320,
+      "boardTitle": "boy / girl",
+      "boardSubtitle": "bạn trai / bạn gái",
+      "subtitle": "I am a boy (bạn trai) • I am a girl (bạn gái)",
+      "vocabBadge": "boy = bạn trai | girl = bạn gái"
+    },
+    {
+      "id": "happy_friend",
+      "title": "Từ happy + friend",
+      "startSec": 320,
+      "endSec": 400,
+      "boardTitle": "happy • friend",
+      "boardSubtitle": "We are friends!",
+      "subtitle": "Happy! We are friends! (happy = vui, friend = bạn)",
+      "vocabBadge": "happy = vui | friend = bạn"
+    },
+    {
+      "id": "chant",
+      "title": "Hát vận động",
+      "startSec": 400,
+      "endSec": 460,
+      "boardTitle": "Vỗ tay theo nhịp!",
+      "boardSubtitle": "Hello, my name is Muse!",
+      "subtitle": "Hello, hello, my name is Muse. I am five, I am happy!"
+    },
+    {
+      "id": "qa_end",
+      "title": "Hỏi đáp & Kết",
+      "startSec": 460,
+      "endSec": 510,
+      "boardTitle": "How old are you?",
+      "boardSubtitle": "I am five years old!",
+      "subtitle": "How old are you? = Con mấy tuổi? Hẹn tập sau học màu sắc nhé!",
+      "pauseStartSec": 472,
+      "pauseDurationSec": 3,
+      "pausePrompt": "Bé giơ ngón tay và nói tuổi của mình nhé!"
+    }
+  ]
+}
