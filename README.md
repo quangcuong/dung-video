@@ -1,2 +1,31 @@
-# dung-video
-repo video code
+# Dựng video bài học
+
+Repo code dựng video bài học bằng Remotion (TypeScript + SVG), theo chuẩn bàn giao đã duyệt ngày 29/12/2026.
+
+## Chuẩn
+
+- Composition `LessonClip`, 1280×720, 30 fps, thời lượng theo props.
+- Mỗi clip một file props JSON trong `props/`: `scene`, `boardParts` (chữ trên bảng tiếng Việt đúng nguyên văn, không tự sửa dấu), `subtitle` khớp nguyên văn lời dẫn, `narrationStart`, `params` của cảnh.
+- Âm thanh: `public/narration.mp3` và `public/music.wav` đọc bằng `staticFile`, bật bằng `hasNarration` / `hasMusic` trong props. Không tự tạo giọng trong code.
+- Không đường dẫn tuyệt đối, không API key, không gọi mạng khi render.
+- Bên viết code tự render thử 1 clip và kiểm tra khung hình trước khi bàn giao. Không đưa `node_modules/` và video đã render vào repo/zip.
+
+## Cài đặt
+
+```bash
+npm install
+```
+
+## Render (lệnh duy nhất)
+
+```bash
+npx remotion render src/index.ts LessonClip out/clip.mp4 --props=props/example.json
+```
+
+Đổi clip: thay `props/example.json` bằng file props của clip cần render và đổi tên file xuất trong `out/`.
+
+## Xem thử trong Studio
+
+```bash
+npm run studio
+```
