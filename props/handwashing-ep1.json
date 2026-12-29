@@ -1,0 +1,71 @@
+{
+  "channelName": "Đọc truyện bé nghe",
+  "episodeTitle": "Kỹ năng sống tập 1 — Rửa tay đúng cách",
+  "durationInSeconds": 495,
+  "narrationStart": 0.5,
+  "hasNarration": false,
+  "hasMusic": false,
+  "narrationFile": "narration.mp3",
+  "musicFile": "music.wav",
+  "musicVolume": 0.12,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "Mở đầu",
+      "startSec": 0,
+      "endSec": 50,
+      "boardTitle": "Rửa tay trước khi ăn!",
+      "boardSubtitle": "Kỹ năng sống — Tập 1",
+      "subtitle": "Tay Muse dính cát rồi! Phải rửa tay sạch trước khi cầm bánh nhé!",
+      "badge": "Tập 1: Rửa tay"
+    },
+    {
+      "id": "germs",
+      "title": "Vi khuẩn vô hình",
+      "startSec": 50,
+      "endSec": 110,
+      "boardTitle": "Vi khuẩn vô hình",
+      "boardSubtitle": "Tay nhìn sạch vẫn cần rửa xà phòng!",
+      "subtitle": "Các bạn vi khuẩn nhỏ xíu thích trốn trên tay và làm bé đau bụng đấy!",
+      "badge": "Nhìn kỹ nào!"
+    },
+    {
+      "id": "six_steps",
+      "title": "6 bước rửa tay",
+      "startSec": 110,
+      "endSec": 270,
+      "boardTitle": "6 bước rửa tay sạch",
+      "boardSubtitle": "Làm cùng Muse nhé!",
+      "subtitle": "Cùng Muse làm thật 6 bước rửa tay với xà phòng trong 20 giây!"
+    },
+    {
+      "id": "when_to_wash",
+      "title": "Khi nào rửa tay?",
+      "startSec": 270,
+      "endSec": 350,
+      "boardTitle": "Khi nào cần rửa tay?",
+      "boardSubtitle": "3 thời điểm bé cần nhớ!",
+      "subtitle": "Trước khi ăn, sau khi đi vệ sinh và sau khi chơi ngoài sân!",
+      "badge": "3 lúc cần nhớ"
+    },
+    {
+      "id": "chant",
+      "title": "Hát vận động",
+      "startSec": 350,
+      "endSec": 410,
+      "boardTitle": "Bài hát rửa tay",
+      "boardSubtitle": "Chà tay theo nhịp nào!",
+      "subtitle": "Xoa xoa xà phòng, rửa sạch kẽ tay, đôi tay thơm tho mỗi ngày!",
+      "badge": "Hát cùng Muse!"
+    },
+    {
+      "id": "qa_end",
+      "title": "Chơi cùng ba mẹ & Kết",
+      "startSec": 410,
+      "endSec": 495,
+      "boardTitle": "Đôi tay sạch sẽ!",
+      "boardSubtitle": "Tập sau: Qua đường an toàn!",
+      "subtitle": "Ba mẹ cùng bé rửa tay thật ở bồn rửa nhé! Hẹn tập sau qua đường an toàn!"
+    }
+  ]
+}
